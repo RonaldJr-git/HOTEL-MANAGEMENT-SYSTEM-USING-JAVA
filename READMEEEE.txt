@@ -1,0 +1,3 @@
+-Watch the video on how to run
+- you can edit the app using Java IDE and open the file
+- when checking out you can edit the date and time of the device you are using
